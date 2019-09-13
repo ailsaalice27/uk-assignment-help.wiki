@@ -10,7 +10,7 @@ Following the previous example, your main list could include words like: "books"
 Over time, this process will help you expand your vocabulary . Also, these words will make your writing more vibrant.
 
 2. Act as a reporter
-When you determine the subject of the writing, explore deeply the possible options to create your thesis. Make questions. Be curious The more questions you ask before writing, the more information you will have to use in the essay.
+When you determine the subject of the [assignment](https://www.assignmentbox.co.uk/), explore deeply the possible options to create your thesis. Make questions. Be curious The more questions you ask before writing, the more information you will have to use in the essay.
 
 A good writing that covers a lot of content in a succinct way. By acting as a reporter, you will get valuable quotes, resources and vocabulary to start writing.
 
@@ -30,9 +30,9 @@ If you are going to write about the three main problems writers have today, you 
 4. Explore both sides of the matter
 If you have to write a long or complex wording, it may be a good idea to explore both sides of the subject before you begin. At the time of writing, you should concentrate on only one side. But, while you prepare, you can more easily develop your thesis with a list of comparative points on each side.
 
-Also, when exploring opinions against it, you will know which points you need to address better in your writing. This exercise helps you learn more about the subject and enrich your vocabulary to improve the essay.
+Also, when exploring opinions against it, you will know which points you need to address better in your writing. This exercise helps you learn more about the subject and enrich your vocabulary to improve the homework.
 
-Imagine that you want to write an essay about why people should drink less coffee. In this case, you have to think about the opposite side: the benefits of coffee. How could people leave if they are addicted? And the antioxidants in coffee? Are they not good? Explore the whole concept (both sides of the subject) before writing.
+Imagine that you want to [write your assignment](https://www.assignmentbox.co.uk/do-my-assignment) about why people should drink less coffee. In this case, you have to think about the opposite side: the benefits of coffee. How could people leave if they are addicted? And the antioxidants in coffee? Are they not good? Explore the whole concept (both sides of the subject) before writing.
 
 5. Read backwards
 Writing with proper grammar is difficult, even for people who speak English fluently. But, since you are learning, you have an advantage. Many native speakers learn with grammatical mistakes from the beginning. And it is difficult to correct the damage caused after writing incorrectly for a lifetime.
